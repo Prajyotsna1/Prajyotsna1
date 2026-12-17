@@ -1,7 +1,7 @@
 <!-- DESIGN 5 · EDITORIAL — pastel, a header sky that follows the time of day, project stories with real numbers -->
 <!-- Copy ./assets and ./.github into your Prajyotsna1/Prajyotsna1 repo with this README, then run the "Update sky header" workflow once. -->
 
-<a href="#a-day-of-skies"><img src="https://raw.githubusercontent.com/Prajyotsna1/Prajyotsna1/sky/hero-now.svg" width="100%" alt="Prajyotsna T, under the sky from my portfolio that matches the current time in India, with that time shown" /></a>
+<img src="https://raw.githubusercontent.com/Prajyotsna1/Prajyotsna1/sky/hero-now.svg" width="100%" alt="Prajyotsna T, under the sky from my portfolio that matches the current time in India, with that time shown" />
 
 I build Android and web apps, and the machine-learning models behind them. Most of my work is about keeping people safe: catching scam calls as they happen, and helping students ask for support sooner.
 
@@ -45,23 +45,9 @@ Korean colour analysis usually means a paid, in-person session. ColorAnaly does 
 
 [ai-survey-generator](https://github.com/Prajyotsna1/ai-survey-generator) turns a topic into a ready-to-use survey, built with Flask and the Gemini API.
 
-## A day of skies
-
-My portfolio paints a different pixel sky for every part of the day, and so does the header above. It follows India time and shows the clock there, updated every five minutes. Come back tonight and it will look different.
-
-<img src="assets/sky/day-strip.svg" width="100%" alt="The eight skies from my portfolio: late night from midnight, pre-dawn from 03:30, dawn from 05:30, morning from 07:00, day from 10:00, sunset from 16:00, twilight from 18:30 and night from 20:00" />
-
 ## Skills
 
 <img src="assets/skills.svg" width="100%" alt="Skills. Mobile: Kotlin, Jetpack Compose, Android, Firebase. Web: MERN (MongoDB, Express, React, Node.js), Frappe, Tailwind CSS, Bootstrap, Vanilla JS, HTML, CSS, Flask. AI and data: Python, scikit-learn, pandas, NumPy, Gemini API, MediaPipe. Also: Java, C++, Git." />
-
-## On GitHub
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Prajyotsna1&show_icons=true&rank_icon=github&hide_border=true&bg_color=f2edfb&title_color=6c4ab6&text_color=3d3554&icon_color=9b7fd4" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prajyotsna1&layout=compact&hide=c%2B%2B,c,cuda,metal,glsl,wgsl,cmake,objective-c&hide_border=true&bg_color=f2edfb&title_color=6c4ab6&text_color=3d3554" alt="Top languages" />
-  <img height="160" src="https://streak-stats.demolab.com?user=Prajyotsna1&hide_current_streak=true&card_width=330&hide_border=true&background=f2edfb&sideNums=3d3554&sideLabels=6c4ab6&dates=8a7fa8&stroke=ddd3f0" alt="Total contributions and longest streak" />
-</p>
 
 <!--
 ## Hackathons
