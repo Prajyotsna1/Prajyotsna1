@@ -39,7 +39,7 @@ Korean colour analysis usually means a paid, in-person session. ColorAnaly does 
 
 <img src="assets/coloranaly-undertones.svg" width="100%" alt="ColorAnaly sorts skin into 8 undertone types: warm, neutral-warm, neutral, neutral-cool, cool, olive, warm olive and cool olive" />
 
-[Explore the code](https://github.com/Prajyotsna1/ColorAnaly) · [See how undertones are classified](https://github.com/Prajyotsna1/ColorAnaly/blob/HEAD/src/utils/undertoneClassifier.js)
+**[Try it live as ChromaSense](https://chromasense.netlify.app/)** · [Explore the code](https://github.com/Prajyotsna1/ColorAnaly) · [See how undertones are classified](https://github.com/Prajyotsna1/ColorAnaly/blob/HEAD/src/utils/undertoneClassifier.js)
 
 `React` `Vite` `MediaPipe` `Framer Motion`
 
