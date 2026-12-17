@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-labelledby="t d">
+  <title id="t">ColorAnaly undertone types</title>
+  <desc id="d">ColorAnaly sorts skin into 8 undertone types in the browser: warm, neutral-warm, neutral, neutral-cool, cool, olive, warm olive and cool olive. Swatches are illustrative.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .serif { font-family: Georgia, "Times New Roman", serif; }
+    .label { fill: #8a6a58; font-size: 13px; letter-spacing: 1px; }
+    .chip { fill: #3d2a20; font-size: 12px; }
+  </style>
+  <rect width="900" height="170" rx="4" fill="#fdf1e8"/>
+
+  <text x="30" y="40" class="mono label">COLORANALY  /  UNDERTONES</text>
+  <text x="30" y="108" class="serif" font-size="50" fill="#3d2a20">8 types</text>
+  <text x="30" y="144" class="mono" font-size="15" fill="#b5654a">read from one photo, in the browser</text>
+
+  <text x="380" y="40" class="mono label">WARM  →  NEUTRAL  →  COOL  ·  OLIVE</text>
+
+  <g class="mono chip">
+    <rect x="380" y="60" width="22" height="22" rx="3" fill="#d9a066"/><text x="410" y="76">Warm</text>
+    <rect x="510" y="60" width="22" height="22" rx="3" fill="#d6ab86"/><text x="540" y="76">Neutral-warm</text>
+    <rect x="660" y="60" width="22" height="22" rx="3" fill="#cdae98"/><text x="690" y="76">Neutral</text>
+    <rect x="770" y="60" width="22" height="22" rx="3" fill="#c9a7a6"/><text x="800" y="76">Neutral-cool</text>
+
+    <rect x="380" y="110" width="22" height="22" rx="3" fill="#c99aaa"/><text x="410" y="126">Cool</text>
+    <rect x="510" y="110" width="22" height="22" rx="3" fill="#a9a46b"/><text x="540" y="126">Olive</text>
+    <rect x="660" y="110" width="22" height="22" rx="3" fill="#b89b5c"/><text x="690" y="126">Warm olive</text>
+    <rect x="770" y="110" width="22" height="22" rx="3" fill="#8e9a80"/><text x="800" y="126">Cool olive</text>
+  </g>
+</svg>
