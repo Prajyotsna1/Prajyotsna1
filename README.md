@@ -5,7 +5,7 @@
 
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ftimeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FKolkata&query=%24.time&label=India&suffix=%20IST&style=flat-square&labelColor=6c4ab6&color=f2edfb" alt="Current time in India" />
 
-I build Android and web apps, and the machine-learning models behind them. Most of my work is about keeping people safe: catching scam calls as they happen, and helping students ask for support sooner.
+I build web apps, and the machine-learning models behind them. 
 
 [LinkedIn](https://www.linkedin.com/in/prajyotsna-thiyassheri-72065528a/) · [Email](mailto:prajyotsna01@gmail.com) · [All repositories](https://github.com/Prajyotsna1?tab=repositories)
 
