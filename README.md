@@ -1,7 +1,9 @@
-<!-- DESIGN 5 · EDITORIAL — pastel, a header sky that follows the time of day, project stories with real numbers -->
+<!-- DESIGN 5 · EDITORIAL — pastel, a header sky, a live India clock, project stories -->
 <!-- Copy ./assets and ./.github into your Prajyotsna1/Prajyotsna1 repo with this README, then run the "Update sky header" workflow once. -->
 
-<img src="https://raw.githubusercontent.com/Prajyotsna1/Prajyotsna1/sky/hero-now.svg" width="100%" alt="Prajyotsna T, under the sky from my portfolio that matches the current time in India, with that time shown" />
+<img src="https://raw.githubusercontent.com/Prajyotsna1/Prajyotsna1/sky/hero-now.svg" width="100%" alt="Prajyotsna T, under a pastel pixel sky from my portfolio" />
+
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ftimeapi.io%2Fapi%2FTime%2Fcurrent%2Fzone%3FtimeZone%3DAsia%2FKolkata&query=%24.time&label=India&suffix=%20IST&style=flat-square&labelColor=6c4ab6&color=f2edfb" alt="Current time in India" />
 
 I build Android and web apps, and the machine-learning models behind them. Most of my work is about keeping people safe: catching scam calls as they happen, and helping students ask for support sooner.
 
@@ -15,8 +17,6 @@ What if your phone could hear a scam before you fall for it? CyberSentinel liste
 
 I trained the classifier in Python on 7 scam types in English, Hindi, Hinglish and Marathi, including 82 lines quoted from 13 Indian news reports. Then I rebuilt its features in Kotlin and tested that both versions give the same answer.
 
-<img src="assets/cybersentinel-eval.svg" width="100%" alt="CyberSentinel: 21 of 21 held-out calls given the right scam type, 40 of 45 single lines, 0 of 30 ordinary calls raised a false alert" />
-
 [Explore the code](https://github.com/Prajyotsna1/CyberSentinal) · [Read the training notes](https://github.com/Prajyotsna1/CyberSentinal/tree/dec_month/ml) · [See the detection engine](https://github.com/Prajyotsna1/CyberSentinal/tree/dec_month/app/src/main/java/com/example/scamcallmonitor/detection)
 
 `Kotlin` `Jetpack Compose` `Firebase` `Gemini API` `Python` `scikit-learn`
@@ -27,8 +27,6 @@ I trained the classifier in Python on 7 scam types in English, Hindi, Hinglish a
 
 Students rarely book a counsellor on their first bad day. MindfulConnect starts with a short DASS-21 check-in, saves the scores, and lets students book a session with a counsellor, with email updates along the way. A Gemini chatbot is there for the moments in between.
 
-<img src="assets/mindfulconnect-dass21.svg" width="100%" alt="MindfulConnect: the DASS-21 check-in asks 21 questions, 7 each for depression, anxiety and stress" />
-
 [Explore the code](https://github.com/Prajyotsna1/MindfulConnect) · [See the check-in API](https://github.com/Prajyotsna1/MindfulConnect/blob/HEAD/backend/routes/dass21.js) · [See the chatbot route](https://github.com/Prajyotsna1/MindfulConnect/blob/HEAD/backend/routes/chatbot.js)
 
 `MongoDB` `Express` `React` `Node.js` `JWT` `Gemini API`
@@ -36,8 +34,6 @@ Students rarely book a counsellor on their first bad day. MindfulConnect starts 
 ### [ColorAnaly](https://github.com/Prajyotsna1/ColorAnaly)
 
 Korean colour analysis usually means a paid, in-person session. ColorAnaly does it from one photo. MediaPipe finds your face in the browser, the app samples your skin and corrects for lighting, then sorts it into one of 8 undertone types with a palette to match.
-
-<img src="assets/coloranaly-undertones.svg" width="100%" alt="ColorAnaly sorts skin into 8 undertone types: warm, neutral-warm, neutral, neutral-cool, cool, olive, warm olive and cool olive" />
 
 **[Try it live as ChromaSense](https://chromasense.netlify.app/)** · [Explore the code](https://github.com/Prajyotsna1/ColorAnaly) · [See how undertones are classified](https://github.com/Prajyotsna1/ColorAnaly/blob/HEAD/src/utils/undertoneClassifier.js)
 

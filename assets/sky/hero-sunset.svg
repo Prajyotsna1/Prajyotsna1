@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t">
-  <title id="t">Prajyotsna T, under the sunset sky from my portfolio, at HH:MM India time</title>
+  <title id="t">Prajyotsna T, under the sunset sky from my portfolio</title>
   <style>
   .serif { font-family: Georgia, 'Times New Roman', serif; }
   .mono  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -12,6 +12,4 @@
     <text x="48" y="118" class="serif" font-size="60" fill="#ffffff">Prajyotsna T</text>
     <text x="50" y="160" class="mono" font-size="18" letter-spacing="2" fill="#f3ecff">ANDROID · MACHINE LEARNING · WEB</text>
   </g>
-  <rect x="48" y="226" width="318" height="36" rx="18" fill="rgba(255,255,255,0.78)"/>
-  <text x="66" y="250" class="mono" font-size="15" letter-spacing="1" fill="#2e2546">SUNSET IN INDIA · HH:MM IST</text>
 </svg>

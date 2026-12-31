@@ -1,15 +1,13 @@
-# Only needed for Design 5. Copy this file into your Prajyotsna1/Prajyotsna1 repo at
-# .github/workflows/sky.yml, then run it once from the Actions tab.
+# Picks the sky banner that matches the time in India (same times as SKIES in the portfolio's
+# src/data/sky.ts) and publishes it as hero-now.svg on the `sky` branch, which the README shows.
 #
-# Every 5 minutes it checks the time in India, picks the matching sky banner
-# (same times as SKIES in the portfolio's src/data/sky.ts), writes the current time into it,
-# and publishes it as hero-now.svg on the `sky` branch. The README shows that file, so the
-# header and its clock change through the day without new commits on main.
+# GitHub starts scheduled runs late and skips many: on this repo they really run every 4 to 10
+# hours. So the banner has no clock on it. The README's clock is a separate live badge.
 name: Update sky header
 
 on:
   schedule:
-    - cron: "*/5 * * * *"    # GitHub's shortest schedule; runs can start a few minutes late
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -28,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Pick the sky and stamp the current time in India
+      - name: Pick the sky for the current time in India
         run: |
           now=$(TZ=Asia/Kolkata date +%H:%M)
           minute=$(( 10#${now%%:*} * 60 + 10#${now##*:} ))
@@ -42,7 +40,7 @@ jobs:
           [ "$minute" -ge 1200 ] && sky=night
           echo "India time $now -> $sky"
           mkdir -p dist
-          sed "s/HH:MM/$now/g" "assets/sky/hero-$sky.svg" > dist/hero-now.svg
+          cp "assets/sky/hero-$sky.svg" dist/hero-now.svg
 
       - name: Publish to the sky branch
         uses: crazy-max/ghaction-github-pages@v4
